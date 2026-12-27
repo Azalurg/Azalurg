@@ -7,3 +7,5 @@ count:
 cards:
   languages:
     hide: [Jupyter Notebook]
+look:
+  animations: false # still cards show only the all-time numbers
