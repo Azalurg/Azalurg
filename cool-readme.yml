@@ -1,0 +1,9 @@
+# https://github.com/pedrocatalao/github-cool-readme#settings
+user: Azalurg
+show: [summary, languages]
+count:
+  private: false # needs a personal token; the workflow uses the built-in one
+  orgs: false
+cards:
+  languages:
+    hide: [Jupyter Notebook]

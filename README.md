@@ -35,6 +35,19 @@ I'm Patryk. By day I build serverless backends in Python and AWS ☁️. After h
 - ✅ **[NDG Linux Essentials](https://www.netacad.com/courses/linux-essentials)**, Cisco Networking Academy *(completed, 2021)*
 - ✅ **[CCNA R&S: Introduction to Networks](https://www.netacad.com/courses/ccna-introduction-networks)**, Cisco Networking Academy *(completed, 2020)*
 
+## 📊 Player stats
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Azalurg/Azalurg/cards/summary-dark.svg">
+    <img src="https://raw.githubusercontent.com/Azalurg/Azalurg/cards/summary-light.svg" width="400" alt="GitHub stats">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Azalurg/Azalurg/cards/languages-dark.svg">
+    <img src="https://raw.githubusercontent.com/Azalurg/Azalurg/cards/languages-light.svg" width="400" alt="Most used languages">
+  </picture>
+</div>
+
 ## 🔥 Meet me by the campfire
 
 🌐 [Portfolio](https://azalurg.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/patryk-wawrzyniak-73b20b22b/) · ✉️ [Email](mailto:patryk31415@gmail.com)
