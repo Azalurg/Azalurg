@@ -1,32 +1,42 @@
 # Hello there 👋
 
-Hi, my name is Patryk, and I recently graduated in Computer Science from Gdańsk University. Since my early days, I have been captivated by modern technology, computers, and the vast world of informatics. Alongside my passion for IT, I am passionate about bushcraft, MMA, and fantasy.
+I'm Patryk. By day I build serverless backends in Python and AWS ☁️. After hours I build my mind and body working out 🏋️ or reading 📚.
 
-At this stage of my career, I am eager to delve into various IT roles and professions, such as backend development, DevOps, cybersecurity, and even OS development. With youth and unlimited energy on my side, I am determined to make the most of every opportunity.
+## 📜 Character sheet
 
-If you are looking for a dedicated individual to join your startup, business, or company, feel free to reach out to me. Let's collaborate and make great things happen together!
+| | |
+|---|---|
+| 🧙 **Name** | Patryk |
+| ⚔️ **Class** | Python Backend Engineer |
+| 🛡️ **Guild** | Adtran Networks |
+| 🏰 **Home base** | Gdynia, Poland 🌊 |
+| 🗡️ **Main hand** | Python 🐍 |
+| 🏹 **Off-hand** | AWS ☁️ |
+| 📖 **Spellbook** | Linux 🐧, Cybersec 🔐 |
+| 🎲 **Hobby** | Running 🏃, Gym 🏋️, Investing 📈, Bushcraft 🏕️, Fantasy Books 🐉 |
 
-If you want to see some of my uni projects, [go here](https://github.com/Azalurg-Uni-Projects) 🔍
+## 🗺️ Quest log
 
-</br>
+### Main quests: projects
 
-## GitHub statistics 💯
+- ⚔️ **[ClanManager3](https://github.com/Azalurg/ClanManager3)** *(in progress)*: an event-driven clan simulator on AWS, where heroes go on quests and refuse to be micromanaged. The "3" means exactly what you think.
+- 🎧 **[FinalShelf](https://github.com/Azalurg/FinalShelf)** *(in progress)*: a desktop audiobook manager in Rust and Angular.
+- 🧪 **[LibraAlchemy](https://github.com/Azalurg/LibraAlchemy)** *(completed)*: its ancestor, which turns a folder of audiobooks into a browsable library.
 
-<div align="center">
-  <a href="https://github.com/Azalurg">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Azalurg&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azalurg&layout=compact&langs_count=8&theme=github_dark&hide=jupyter+notebook"/></a>
-</div>
+### Academy quests: education
 
-</br>
+- 🎓 **Master's degree, Information Systems in Security**, [Polish Naval Academy](https://www.amw.gdynia.pl/) *(completed, 2024–2026)*: designed a secure e-voting architecture and learned why paper ballots are still around.
+- 🎓 **Bachelor's degree, Computer Science**, [University of Gdańsk](https://en.ug.edu.pl/) *(completed, 2020–2023)*: the [university archives](https://github.com/Azalurg-Uni-Projects) hold the ancient scrolls. Enter at your own risk.
 
-## Support me 💸
+### Side quests: certificates
 
-- BTC:&emsp;&ensp;&nbsp;`1AKLzsQPdhbj9fSwfE5iHAC9ctmspKihRp`
-- ERC20:&ensp;`0x3C9aC26fD984C05fD1cDBD40c293495624Eb79a2`
-- BEP20:&ensp;`0x3C9aC26fD984C05fD1cDBD40c293495624Eb79a2`
+- 📌 **[AWS Certified Developer - Associate](https://aws.amazon.com/certification/certified-developer-associate/)** *(planned)*
+- ⏳ **[AWS Certified Cloud Practitioner](https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html)** *(in progress)*
+- ✅ **[NDG Linux Essentials](https://www.netacad.com/courses/linux-essentials)**, Cisco Networking Academy *(completed, 2021)*
+- ✅ **[CCNA R&S: Introduction to Networks](https://www.netacad.com/courses/ccna-introduction-networks)**, Cisco Networking Academy *(completed, 2020)*
 
-<div align="center">
-  <img hight="180em" src="https://github.com/Azalurg/Azalurg/blob/output/ocean.svg">
-  <img hight="180em" src="https://github-profile-trophy.vercel.app/?username=azalurg&theme=darkhub&no-frame=true&margin-w=20&title=Stars,Followers,Commits,Issues,MultiLanguage,Repositories">
-</div>
+## 🔥 Meet me by the campfire
+
+🌐 [Portfolio](https://azalurg.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/patryk-wawrzyniak-73b20b22b/) · ✉️ [Email](mailto:patryk31415@gmail.com)
+
+💬 Best conversation starters: backend architecture, AWS, fantasy books, or how to light a fire in the rain.
