@@ -50,6 +50,6 @@ I'm Patryk. By day I build serverless backends in Python and AWS ☁️. After h
 
 ## 🔥 Meet me by the campfire
 
-🌐 [Portfolio](https://azalurg.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/patryk-wawrzyniak-73b20b22b/) · ✉️ [Email](mailto:patryk31415@gmail.com)
+🌐 [Portfolio](https://azalurg.github.io) · 📄 [CV](https://azalurg.github.io/Patryk_Wawrzyniak_CV.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/patryk-wawrzyniak-73b20b22b/) · ✉️ [Email](mailto:patryk31415@gmail.com)
 
 💬 Best conversation starters: backend architecture, AWS, fantasy books, or how to light a fire in the rain.
